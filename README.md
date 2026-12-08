@@ -4,6 +4,8 @@
 
 ---
 
+## To obtain the most up-to-date and optimized version, you should use the [RULEOPS](https://github.com/A113L/RULEOPS) package.
+
 ## 📋 Table of Contents
 
 - [Overview](#-overview)
